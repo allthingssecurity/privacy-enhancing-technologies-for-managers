@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="450" viewBox="0 0 680 450">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="8.0" y="6.0" width="664.0" height="68.0" rx="0" fill="#eaf3f2" stroke="none" stroke-width="1.2"/>
+<g transform="translate(14.0,20.0) scale(0.8333)" stroke="#2c483c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><circle cx="13" cy="24" r="9" fill="#eaf3f2"/><circle cx="13" cy="24" r="2.6" fill="#ffffff"/><line x1="22" y1="24" x2="45" y2="24" stroke-width="3.4"/><line x1="37" y1="24" x2="37" y2="31" stroke-width="3.4"/><line x1="42" y1="24" x2="42" y2="30" stroke-width="3.4"/></g>
+<text x="64.0" y="47.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" font-weight="600" fill="#2c483c" text-anchor="start">holding the keys</text>
+<line x1="272.0" y1="40.0" x2="320.0" y2="40.0" stroke="#2c483c" stroke-width="2.4"/>
+<polygon points="330.0,40.0 320.0,45.0 320.0,35.0" fill="#2c483c"/>
+<g transform="translate(340.0,18.0) scale(0.9167)" stroke="#2c483c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><circle cx="24" cy="15" r="8.5" fill="#eaf3f2"/><path d="M7 45 C7 29 41 29 41 45 Z" fill="#eaf3f2"/></g>
+<text x="396.0" y="47.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" fill="#1c2622" text-anchor="start">the Head of IT</text>
+<text x="64.0" y="121.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" font-weight="600" fill="#2c483c" text-anchor="start">the privacy budget</text>
+<line x1="272.0" y1="114.0" x2="320.0" y2="114.0" stroke="#2c483c" stroke-width="2.4"/>
+<polygon points="330.0,114.0 320.0,119.0 320.0,109.0" fill="#2c483c"/>
+<g transform="translate(340.0,92.0) scale(0.9167)" stroke="#2c483c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><circle cx="24" cy="15" r="8.5" fill="#eaf3f2"/><path d="M7 45 C7 29 41 29 41 45 Z" fill="#eaf3f2"/></g>
+<text x="396.0" y="121.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" fill="#1c2622" text-anchor="start">the Chief Data Officer</text>
+<rect x="8.0" y="154.0" width="664.0" height="68.0" rx="0" fill="#eaf3f2" stroke="none" stroke-width="1.2"/>
+<text x="64.0" y="195.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" font-weight="600" fill="#2c483c" text-anchor="start">checking every table</text>
+<line x1="272.0" y1="188.0" x2="320.0" y2="188.0" stroke="#2c483c" stroke-width="2.4"/>
+<polygon points="330.0,188.0 320.0,193.0 320.0,183.0" fill="#2c483c"/>
+<g transform="translate(340.0,166.0) scale(0.9167)" stroke="#2c483c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><circle cx="24" cy="15" r="8.5" fill="#eaf3f2"/><path d="M7 45 C7 29 41 29 41 45 Z" fill="#eaf3f2"/></g>
+<text x="396.0" y="195.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" fill="#1c2622" text-anchor="start">the Data Protection Officer</text>
+<text x="64.0" y="269.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" font-weight="600" fill="#2c483c" text-anchor="start">the yearly audit</text>
+<line x1="272.0" y1="262.0" x2="320.0" y2="262.0" stroke="#2c483c" stroke-width="2.4"/>
+<polygon points="330.0,262.0 320.0,267.0 320.0,257.0" fill="#2c483c"/>
+<g transform="translate(340.0,240.0) scale(0.9167)" stroke="#2c483c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><circle cx="24" cy="15" r="8.5" fill="#eaf3f2"/><path d="M7 45 C7 29 41 29 41 45 Z" fill="#eaf3f2"/></g>
+<text x="396.0" y="257.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" fill="#1c2622" text-anchor="start">an outside auditor, reports</text>
+<text x="396.0" y="281.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" fill="#1c2622" text-anchor="start">to the audit committee</text>
+<rect x="8.0" y="302.0" width="664.0" height="68.0" rx="0" fill="#eaf3f2" stroke="none" stroke-width="1.2"/>
+<text x="64.0" y="343.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" font-weight="600" fill="#2c483c" text-anchor="start">the exit plan</text>
+<line x1="272.0" y1="336.0" x2="320.0" y2="336.0" stroke="#2c483c" stroke-width="2.4"/>
+<polygon points="330.0,336.0 320.0,341.0 320.0,331.0" fill="#2c483c"/>
+<g transform="translate(340.0,314.0) scale(0.9167)" stroke="#2c483c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><circle cx="24" cy="15" r="8.5" fill="#eaf3f2"/><path d="M7 45 C7 29 41 29 41 45 Z" fill="#eaf3f2"/></g>
+<text x="396.0" y="343.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" fill="#1c2622" text-anchor="start">the Head of Legal</text>
+<rect x="16.0" y="388.0" width="652.0" height="50.0" rx="6" fill="#ffffff" stroke="#a3407e" stroke-width="2.4" stroke-dasharray="7 5"/>
+<text x="342.0" y="420.0" font-family="Seravek, &#x27;Gill Sans&#x27;, &#x27;Avenir Next&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif" font-size="19" fill="#1c2622" text-anchor="middle">one post a job; the people who analyse hold no keys</text>
+</svg>

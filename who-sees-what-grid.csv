@@ -1,0 +1,16 @@
+Party,The records,Who they are,A partner's secret (such as a model),The answers: in a report,The answers: on a public page,Notes
+"Example (Elmvale, invented): the trust",may see,may see,must never see,may see,may see,"Elmvale's grid, 17 December 2026 (chapter 10, Figure 10.3); the secret is the drug company's model"
+"Example (Elmvale, invented): the university","may see, inside the reading room only",must never see,must never see,may see,may see,
+"Example (Elmvale, invented): the drug company",must never see,must never see,may see,may see,may see,
+"Example (Elmvale, invented): the public",must never see,must never see,must never see,may see,may see,
+"Example (Elmvale, invented): the platform vendor",must never see,must never see,must never see,may see,may see,
+"Example (Elmvale, invented): the other hospitals",must never see,must never see,must never see,may see,may see,
+"Example (Elmvale, invented): the cloud",must never see,must never see,must never see,may see,may see,
+,,,,,,
+Us,,,,,,"Write may see, must never see, or ? in each cell"
+[The partner],,,,,,
+[The partner's suppliers],,,,,,
+[Our supplier],,,,,,
+[The cloud or hosting firm],,,,,,
+The public,,,,,,
+[Anyone else],,,,,,
